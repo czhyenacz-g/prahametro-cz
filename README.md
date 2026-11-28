@@ -5,6 +5,10 @@ pražského metra a spusť k nim pěší navigaci v Google/Apple Maps. Plus
 vlastní čitelná, přibližovatelná schematická mapa metra (linky A, B, C)
 a jedna nenápadná reklamní pozice (zatím jen placeholder).
 
+> **Strategická vize:** dlouhodobý směr projektu („praktický průvodce cestováním po Praze“)
+> je v [`VISION.md`](VISION.md). Před větší změnou si ho přečti a zhodnoť pět kritérií rozvoje.
+> Centrální přehled je `/srv/projects/THINKING_BIG_2031.md`.
+
 ## Co MVP umí
 
 - Najde tvou polohu (`navigator.geolocation`) a ukáže 3 nejbližší vstupy
