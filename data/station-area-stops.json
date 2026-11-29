@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T10:41:34.005Z",
+  "generatedAt": "2026-11-29T10:44:55.163Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -120,8 +120,8 @@
             "name": "21",
             "mode": "tram",
             "headsigns": [
-              "Kubánské náměstí",
-              "Slivenec"
+              "Slivenec",
+              "Kubánské náměstí"
             ]
           },
           {
@@ -196,8 +196,7 @@
             "name": "4",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Žižkov",
-              "Vozovna Hloubětín"
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -219,8 +218,7 @@
             "name": "7",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Žižkov",
-              "Vozovna Hloubětín"
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -288,8 +286,8 @@
             "name": "23",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Žižkov",
-              "Vozovna Hloubětín"
+              "Vozovna Hloubětín",
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -1096,8 +1094,8 @@
             "name": "21",
             "mode": "tram",
             "headsigns": [
-              "Kubánské náměstí",
-              "Slivenec"
+              "Slivenec",
+              "Kubánské náměstí"
             ]
           },
           {
@@ -1178,8 +1176,7 @@
             "name": "4",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Žižkov",
-              "Vozovna Hloubětín"
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -1237,8 +1234,8 @@
             "mode": "tram",
             "headsigns": [
               "Bílá labuť",
-              "Vozovna Žižkov",
-              "Vozovna Hloubětín"
+              "Vozovna Hloubětín",
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -1349,13 +1346,6 @@
               "Olšanské hřbitovy",
               "Krematorium Strašnice",
               "Staré Strašnice"
-            ]
-          },
-          {
-            "name": "15",
-            "mode": "tram",
-            "headsigns": [
-              "Olšanské hřbitovy"
             ]
           },
           {
@@ -1612,13 +1602,6 @@
             ]
           },
           {
-            "name": "7",
-            "mode": "tram",
-            "headsigns": [
-              "Bílá labuť"
-            ]
-          },
-          {
             "name": "8",
             "mode": "tram",
             "headsigns": [
@@ -1707,13 +1690,6 @@
           },
           {
             "name": "2",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Vokovice"
-            ]
-          },
-          {
-            "name": "7",
             "mode": "tram",
             "headsigns": [
               "Vozovna Vokovice"
