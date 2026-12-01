@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:58:50.416Z",
+  "generatedAt": "2026-12-01T19:39:31.223Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -1457,9 +1457,9 @@
             "name": "414",
             "mode": "bus",
             "headsigns": [
+              "Středokluky,u školy",
               "Koleč,zámek",
-              "Želenice",
-              "Středokluky,u školy"
+              "Želenice"
             ]
           },
           {
@@ -2492,6 +2492,13 @@
               "Nádraží Holešovice",
               "Střížkov"
             ]
+          },
+          {
+            "name": "XS3",
+            "mode": "bus",
+            "headsigns": [
+              "Praha,Českomoravská"
+            ]
           }
         ]
       },
@@ -2534,8 +2541,14 @@
             "name": "377",
             "mode": "bus",
             "headsigns": [
-              "Kostelec n.L.,nám.",
-              "Kostelec n.L.,Martinská"
+              "Kostelec n.L.,nám."
+            ]
+          },
+          {
+            "name": "XS3",
+            "mode": "bus",
+            "headsigns": [
+              "Neratovice,Žel.st."
             ]
           }
         ]
@@ -2768,8 +2781,7 @@
             "name": "377",
             "mode": "bus",
             "headsigns": [
-              "Kostelec n.L.,nám.",
-              "Kostelec n.L.,Martinská"
+              "Kostelec n.L.,nám."
             ]
           }
         ]
