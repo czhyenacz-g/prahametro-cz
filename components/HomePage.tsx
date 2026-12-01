@@ -56,7 +56,7 @@ export default async function HomePage({ locale }: { locale: Locale }) {
           {locale === "cs" && <StationGuidesTeaser />}
           <TicketsTeaser variant="home" locale={locale} />
           {/* Affiliate banner (LEGO Botanicals) jen česky, přímo nad sekcí „Pražské metro na jednom místě“ (první sekce SeoContent). */}
-          {/* V tomhle místě vždy jediná reklama: po dobu kampaně Ronsoft Black Friday místo LEGO, pak zpět LEGO. */}
+          {/* V tomhle místě vždy jediná reklama: reklama Ronsoft místo LEGO; po vypnutí v configu zpět LEGO. */}
           {locale === "cs" &&
             (isRonsoftCampaignActive() ? (
               <div className="mx-auto w-full max-w-2xl px-4 pt-3">
