@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:39:31.223Z",
+  "generatedAt": "2026-12-03T00:47:02.757Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -500,8 +500,7 @@
             "mode": "bus",
             "headsigns": [
               "Špindlerův Mlýn,aut.st.",
-              "Vrchlabí,aut.st.",
-              "Jilemnice,aut.nádr."
+              "Vrchlabí,aut.st."
             ]
           },
           {
@@ -1280,8 +1279,7 @@
             "name": "96",
             "mode": "tram",
             "headsigns": [
-              "Sídliště Petřiny",
-              "Malovanka"
+              "Sídliště Petřiny"
             ]
           },
           {
@@ -1441,8 +1439,8 @@
             "mode": "bus",
             "headsigns": [
               "Kladno,autobusové nádraží",
-              "Kladno,Sítná",
-              "Kladno,gymnasium"
+              "Kladno,gymnasium",
+              "Kladno,Sítná"
             ]
           },
           {
@@ -1506,8 +1504,8 @@
             "name": "330",
             "mode": "bus",
             "headsigns": [
-              "Kladno,Havlíčkovo náměstí",
               "Kladno,autobusové nádraží",
+              "Kladno,Havlíčkovo náměstí",
               "Libušín,náměstí"
             ]
           },
