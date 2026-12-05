@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:24:07.751Z",
+  "generatedAt": "2026-12-05T10:58:50.383Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -9,6 +9,13 @@
         "lat": 50.091244,
         "lon": 14.439114,
         "routes": [
+          {
+            "name": "1",
+            "mode": "tram",
+            "headsigns": [
+              "Sídliště Petřiny"
+            ]
+          },
           {
             "name": "2",
             "mode": "tram",
@@ -315,8 +322,8 @@
             "name": "31",
             "mode": "tram",
             "headsigns": [
-              "Vysočanská",
-              "Spojovací"
+              "Spojovací",
+              "Vysočanská"
             ]
           },
           {
@@ -499,8 +506,8 @@
             "name": "405",
             "mode": "bus",
             "headsigns": [
-              "Špindlerův Mlýn,aut.st.",
-              "Vrchlabí,aut.st."
+              "Vrchlabí,aut.st.",
+              "Špindlerův Mlýn,aut.st."
             ]
           },
           {
@@ -1087,8 +1094,8 @@
             "name": "21",
             "mode": "tram",
             "headsigns": [
-              "Slivenec",
-              "Kubánské náměstí"
+              "Kubánské náměstí",
+              "Slivenec"
             ]
           },
           {
@@ -1271,6 +1278,7 @@
             "name": "95",
             "mode": "tram",
             "headsigns": [
+              "Vozovna Kobylisy",
               "Olšanské hřbitovy",
               "Vozovna Žižkov"
             ]
@@ -1287,6 +1295,7 @@
             "mode": "tram",
             "headsigns": [
               "Olšanské hřbitovy",
+              "Spojovací",
               "Vozovna Hloubětín"
             ]
           }
@@ -1336,15 +1345,16 @@
             "mode": "tram",
             "headsigns": [
               "Olšanské hřbitovy",
-              "Krematorium Strašnice",
-              "Staré Strašnice"
+              "Ústřední dílny DP",
+              "Krematorium Strašnice"
             ]
           },
           {
             "name": "96",
             "mode": "tram",
             "headsigns": [
-              "Krematorium Strašnice"
+              "Krematorium Strašnice",
+              "Vozovna Žižkov"
             ]
           }
         ]
