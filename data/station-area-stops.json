@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:58:50.383Z",
+  "generatedAt": "2026-12-06T10:39:31.366Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -322,8 +322,8 @@
             "name": "31",
             "mode": "tram",
             "headsigns": [
-              "Spojovací",
-              "Vysočanská"
+              "Vysočanská",
+              "Spojovací"
             ]
           },
           {
@@ -846,7 +846,8 @@
             "name": "224",
             "mode": "bus",
             "headsigns": [
-              "Vinice Dolní Počernice"
+              "Vinice Dolní Počernice",
+              "Dolnopočernický hřbitov"
             ]
           }
         ]
@@ -1065,7 +1066,7 @@
             "headsigns": [
               "Kubánské náměstí",
               "Vozovna Strašnice",
-              "Ústřední dílny DP"
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -1184,8 +1185,8 @@
             "mode": "tram",
             "headsigns": [
               "Nádraží Holešovice",
-              "Vozovna Kobylisy",
-              "Vozovna Žižkov"
+              "Vozovna Žižkov",
+              "Vozovna Kobylisy"
             ]
           },
           {
@@ -1202,8 +1203,8 @@
             "mode": "tram",
             "headsigns": [
               "Nákladové nádraží Žižkov",
-              "Vozovna Žižkov",
-              "Krematorium Strašnice"
+              "Spojovací",
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -1324,6 +1325,13 @@
               "Spořilov",
               "Vozovna Strašnice"
             ]
+          },
+          {
+            "name": "18",
+            "mode": "tram",
+            "headsigns": [
+              "Vozovna Pankrác"
+            ]
           }
         ]
       },
@@ -1337,7 +1345,8 @@
             "name": "11",
             "mode": "tram",
             "headsigns": [
-              "Ústřední dílny DP"
+              "Ústřední dílny DP",
+              "Spojovací"
             ]
           },
           {
@@ -1346,15 +1355,22 @@
             "headsigns": [
               "Olšanské hřbitovy",
               "Ústřední dílny DP",
-              "Krematorium Strašnice"
+              "Staré Strašnice"
+            ]
+          },
+          {
+            "name": "31",
+            "mode": "tram",
+            "headsigns": [
+              "Vysočanská"
             ]
           },
           {
             "name": "96",
             "mode": "tram",
             "headsigns": [
-              "Krematorium Strašnice",
-              "Vozovna Žižkov"
+              "Vozovna Žižkov",
+              "Krematorium Strašnice"
             ]
           }
         ]
@@ -1773,28 +1789,6 @@
             "mode": "bus",
             "headsigns": [
               "Na Pískách"
-            ]
-          },
-          {
-            "name": "X26",
-            "mode": "bus",
-            "headsigns": [
-              "Na Pískách"
-            ]
-          }
-        ]
-      },
-      {
-        "code": "Z2",
-        "name": "Nádraží Veleslavín",
-        "lat": 50.095577,
-        "lon": 14.345038,
-        "routes": [
-          {
-            "name": "X26",
-            "mode": "bus",
-            "headsigns": [
-              "Dědina"
             ]
           }
         ]
