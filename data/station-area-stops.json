@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:39:31.366Z",
+  "generatedAt": "2026-12-07T11:51:55.432Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -506,8 +506,8 @@
             "name": "405",
             "mode": "bus",
             "headsigns": [
-              "Vrchlabí,aut.st.",
-              "Špindlerův Mlýn,aut.st."
+              "Špindlerův Mlýn,aut.st.",
+              "Vrchlabí,aut.st."
             ]
           },
           {
@@ -2494,13 +2494,6 @@
               "Nádraží Holešovice",
               "Střížkov"
             ]
-          },
-          {
-            "name": "XS3",
-            "mode": "bus",
-            "headsigns": [
-              "Praha,Českomoravská"
-            ]
           }
         ]
       },
@@ -2544,13 +2537,6 @@
             "mode": "bus",
             "headsigns": [
               "Kostelec n.L.,nám."
-            ]
-          },
-          {
-            "name": "XS3",
-            "mode": "bus",
-            "headsigns": [
-              "Neratovice,Žel.st."
             ]
           }
         ]
