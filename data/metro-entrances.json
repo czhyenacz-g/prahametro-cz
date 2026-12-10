@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T15:11:24.657Z",
+  "generatedAt": "2026-12-10T17:02:59.415Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stationCount": 57,
-  "entranceCount": 331,
+  "entranceCount": 333,
   "entrances": [
     {
       "id": "U1040S1E1",
@@ -604,6 +604,32 @@
       "lat": 50.08987,
       "lon": 14.43955,
       "wheelchair": "no",
+      "lines": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "U689S1E304",
+      "stationId": "U689S1",
+      "stationName": "Florenc",
+      "entranceLabel": "E4",
+      "lat": 50.0901,
+      "lon": 14.43972,
+      "wheelchair": "no",
+      "lines": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "U689S1E305",
+      "stationId": "U689S1",
+      "stationName": "Florenc",
+      "entranceLabel": "E5",
+      "lat": 50.09032,
+      "lon": 14.43892,
+      "wheelchair": "yes",
       "lines": [
         "B",
         "C"
