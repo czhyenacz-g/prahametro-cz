@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T17:02:59.415Z",
+  "generatedAt": "2026-12-11T18:27:50.425Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -88,8 +88,8 @@
             "mode": "tram",
             "headsigns": [
               "Sídliště Barrandov",
-              "Vozovna Motol",
-              "Slivenec"
+              "Slivenec",
+              "Vozovna Motol"
             ]
           },
           {
@@ -192,6 +192,13 @@
         "lon": 14.439999,
         "routes": [
           {
+            "name": "1",
+            "mode": "tram",
+            "headsigns": [
+              "Vozovna Hloubětín"
+            ]
+          },
+          {
             "name": "3",
             "mode": "tram",
             "headsigns": [
@@ -232,7 +239,8 @@
             "name": "8",
             "mode": "tram",
             "headsigns": [
-              "Starý Hloubětín"
+              "Starý Hloubětín",
+              "Lehovec"
             ]
           },
           {
@@ -308,6 +316,7 @@
             "name": "25",
             "mode": "tram",
             "headsigns": [
+              "Vozovna Hloubětín",
               "Vozovna Žižkov"
             ]
           },
@@ -337,8 +346,8 @@
             "name": "91",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Žižkov",
-              "Vozovna Kobylisy"
+              "Vozovna Kobylisy",
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -1242,8 +1251,8 @@
             "mode": "tram",
             "headsigns": [
               "Bílá labuť",
-              "Vozovna Hloubětín",
-              "Vozovna Žižkov"
+              "Vozovna Žižkov",
+              "Vozovna Hloubětín"
             ]
           },
           {
@@ -1302,8 +1311,8 @@
             "name": "98",
             "mode": "tram",
             "headsigns": [
-              "Olšanské hřbitovy",
               "Spojovací",
+              "Olšanské hřbitovy",
               "Vozovna Hloubětín"
             ]
           }
@@ -1329,8 +1338,8 @@
             "mode": "tram",
             "headsigns": [
               "Náměstí Bratří Synků",
-              "Spořilov",
-              "Vozovna Strašnice"
+              "Vozovna Strašnice",
+              "Spořilov"
             ]
           },
           {
@@ -1362,6 +1371,13 @@
               "Spojovací",
               "Ústřední dílny DP",
               "Vozovna Hloubětín"
+            ]
+          },
+          {
+            "name": "12",
+            "mode": "tram",
+            "headsigns": [
+              "Lehovec"
             ]
           },
           {
@@ -1423,7 +1439,9 @@
             "name": "911",
             "mode": "bus",
             "headsigns": [
-              "Nádraží Hostivař"
+              "Nádraží Hostivař",
+              "Háje",
+              "I. P. Pavlova"
             ]
           }
         ]
@@ -1439,7 +1457,8 @@
             "mode": "bus",
             "headsigns": [
               "Sídliště Čimice",
-              "Kobylisy"
+              "Kobylisy",
+              "Masarykovo nádraží"
             ]
           },
           {
@@ -1655,7 +1674,8 @@
             "name": "18",
             "mode": "tram",
             "headsigns": [
-              "Nádraží Podbaba"
+              "Nádraží Podbaba",
+              "Vozovna Pankrác"
             ]
           },
           {
@@ -1847,6 +1867,14 @@
               "Zličín",
               "Nový Zličín"
             ]
+          },
+          {
+            "name": "904",
+            "mode": "bus",
+            "headsigns": [
+              "Sídliště Písnice",
+              "I. P. Pavlova"
+            ]
           }
         ]
       },
@@ -1892,6 +1920,13 @@
             "mode": "bus",
             "headsigns": [
               "Praha,Vypich"
+            ]
+          },
+          {
+            "name": "904",
+            "mode": "bus",
+            "headsigns": [
+              "Sídliště Řepy"
             ]
           }
         ]
@@ -2350,7 +2385,8 @@
             "mode": "bus",
             "headsigns": [
               "Cukrovar Čakovice",
-              "Sídliště Čakovice"
+              "Sídliště Čakovice",
+              "I. P. Pavlova"
             ]
           }
         ]
@@ -2511,6 +2547,22 @@
               "Nádraží Holešovice",
               "Střížkov"
             ]
+          },
+          {
+            "name": "911",
+            "mode": "bus",
+            "headsigns": [
+              "Nádraží Hostivař",
+              "Háje",
+              "I. P. Pavlova"
+            ]
+          },
+          {
+            "name": "914",
+            "mode": "bus",
+            "headsigns": [
+              "Smíchovské nádraží"
+            ]
           }
         ]
       },
@@ -2555,6 +2607,13 @@
             "headsigns": [
               "Kostelec n.L.,nám."
             ]
+          },
+          {
+            "name": "914",
+            "mode": "bus",
+            "headsigns": [
+              "Vinoř"
+            ]
           }
         ]
       },
@@ -2594,6 +2653,14 @@
             "headsigns": [
               "Černý Most",
               "Kbely"
+            ]
+          },
+          {
+            "name": "911",
+            "mode": "bus",
+            "headsigns": [
+              "Cukrovar Čakovice",
+              "Sídliště Čakovice"
             ]
           }
         ]
@@ -2645,8 +2712,8 @@
             "mode": "bus",
             "headsigns": [
               "Přezletice,Vinořská",
-              "Veleň,u pomníku",
-              "Přezletice,Kocanda"
+              "Přezletice,Kocanda",
+              "Veleň,u pomníku"
             ]
           },
           {
@@ -2743,8 +2810,8 @@
             "mode": "bus",
             "headsigns": [
               "Přezletice,Vinořská",
-              "Veleň,u pomníku",
-              "Přezletice,Kocanda"
+              "Přezletice,Kocanda",
+              "Veleň,u pomníku"
             ]
           },
           {
