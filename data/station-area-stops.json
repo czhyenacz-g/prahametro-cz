@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:06:30.232Z",
+  "generatedAt": "2026-12-13T16:19:45.484Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -44,7 +44,8 @@
             "name": "5",
             "mode": "tram",
             "headsigns": [
-              "Slivenec"
+              "Slivenec",
+              "Nádraží Holešovice"
             ]
           },
           {
@@ -522,8 +523,8 @@
             "name": "405",
             "mode": "bus",
             "headsigns": [
-              "Špindlerův Mlýn,aut.st.",
-              "Vrchlabí,aut.st."
+              "Vrchlabí,aut.st.",
+              "Špindlerův Mlýn,aut.st."
             ]
           },
           {
@@ -546,9 +547,9 @@
             "name": "720",
             "mode": "bus",
             "headsigns": [
-              "Rokytnice n.Jiz.,Horní Rokytnice",
               "Semily,Terminál",
-              "Turnov,Na Lukách"
+              "Turnov,Na Lukách",
+              "Rokytnice n.Jiz.,Horní Rokytnice"
             ]
           },
           {
