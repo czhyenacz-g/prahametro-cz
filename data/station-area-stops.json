@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:19:45.484Z",
+  "generatedAt": "2026-12-14T17:46:25.402Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -44,8 +44,8 @@
             "name": "5",
             "mode": "tram",
             "headsigns": [
-              "Slivenec",
-              "Nádraží Holešovice"
+              "Nádraží Holešovice",
+              "Slivenec"
             ]
           },
           {
@@ -89,8 +89,8 @@
             "mode": "tram",
             "headsigns": [
               "Sídliště Barrandov",
-              "Slivenec",
-              "Vozovna Motol"
+              "Vozovna Motol",
+              "Slivenec"
             ]
           },
           {
@@ -120,8 +120,7 @@
             "name": "18",
             "mode": "tram",
             "headsigns": [
-              "Nádraží Podbaba",
-              "Vozovna Pankrác"
+              "Nádraží Podbaba"
             ]
           },
           {
@@ -225,8 +224,8 @@
             "name": "6",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Žižkov",
-              "Vozovna Hloubětín"
+              "Vozovna Hloubětín",
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -248,16 +247,16 @@
             "name": "9",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Žižkov",
-              "Vozovna Hloubětín"
+              "Vozovna Hloubětín",
+              "Vozovna Žižkov"
             ]
           },
           {
             "name": "10",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Žižkov",
-              "Vozovna Hloubětín"
+              "Vozovna Hloubětín",
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -287,8 +286,8 @@
             "name": "21",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Žižkov",
-              "Vozovna Hloubětín"
+              "Vozovna Hloubětín",
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -317,8 +316,7 @@
             "name": "25",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Hloubětín",
-              "Vozovna Žižkov"
+              "Vozovna Hloubětín"
             ]
           },
           {
@@ -332,8 +330,8 @@
             "name": "31",
             "mode": "tram",
             "headsigns": [
-              "Vysočanská",
-              "Spojovací"
+              "Spojovací",
+              "Vysočanská"
             ]
           },
           {
@@ -1102,18 +1100,11 @@
             ]
           },
           {
-            "name": "18",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Pankrác"
-            ]
-          },
-          {
             "name": "21",
             "mode": "tram",
             "headsigns": [
-              "Kubánské náměstí",
-              "Slivenec"
+              "Slivenec",
+              "Kubánské náměstí"
             ]
           },
           {
@@ -1212,7 +1203,7 @@
             "headsigns": [
               "Nádraží Holešovice",
               "Vozovna Kobylisy",
-              "Vozovna Žižkov"
+              "Vozovna Hloubětín"
             ]
           },
           {
@@ -1228,8 +1219,8 @@
             "name": "10",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Žižkov",
-              "Vozovna Hloubětín"
+              "Vozovna Hloubětín",
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -1243,8 +1234,8 @@
             "name": "21",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Žižkov",
-              "Vozovna Hloubětín"
+              "Vozovna Hloubětín",
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -1667,8 +1658,7 @@
             "name": "13",
             "mode": "tram",
             "headsigns": [
-              "Náměstí Bratří Synků",
-              "Spořilov"
+              "Náměstí Bratří Synků"
             ]
           },
           {
