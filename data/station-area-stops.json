@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:41:15.651Z",
+  "generatedAt": "2026-12-18T08:34:43.174Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -89,8 +89,8 @@
             "mode": "tram",
             "headsigns": [
               "Sídliště Barrandov",
-              "Vozovna Motol",
-              "Slivenec"
+              "Slivenec",
+              "Vozovna Motol"
             ]
           },
           {
@@ -330,8 +330,8 @@
             "name": "31",
             "mode": "tram",
             "headsigns": [
-              "Spojovací",
-              "Vysočanská"
+              "Vysočanská",
+              "Spojovací"
             ]
           },
           {
@@ -426,7 +426,8 @@
             "mode": "bus",
             "headsigns": [
               "Klánovice",
-              "Michelangelova"
+              "Michelangelova",
+              "Skalka"
             ]
           },
           {
@@ -434,7 +435,8 @@
             "mode": "bus",
             "headsigns": [
               "Sídliště Rohožník",
-              "Depo Hostivař"
+              "Depo Hostivař",
+              "Sídliště Malešice"
             ]
           }
         ]
@@ -846,7 +848,7 @@
             "mode": "bus",
             "headsigns": [
               "Nádraží Holešovice",
-              "Střížkov",
+              "Letňany",
               "Bakovská"
             ]
           },
@@ -1072,7 +1074,9 @@
             "name": "5",
             "mode": "tram",
             "headsigns": [
-              "Slivenec"
+              "Slivenec",
+              "Vozovna Motol",
+              "Vozovna Strašnice"
             ]
           },
           {
@@ -1193,8 +1197,8 @@
             "mode": "tram",
             "headsigns": [
               "Nádraží Holešovice",
-              "Vozovna Žižkov",
-              "Vozovna Kobylisy"
+              "Vozovna Kobylisy",
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -1234,8 +1238,8 @@
             "name": "21",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Hloubětín",
-              "Vozovna Žižkov"
+              "Vozovna Žižkov",
+              "Vozovna Hloubětín"
             ]
           },
           {
@@ -1378,7 +1382,7 @@
             "headsigns": [
               "Olšanské hřbitovy",
               "Krematorium Strašnice",
-              "Ústřední dílny DP"
+              "Kobylisy"
             ]
           },
           {
@@ -1408,7 +1412,8 @@
             "name": "905",
             "mode": "bus",
             "headsigns": [
-              "Jižní Město"
+              "Jižní Město",
+              "I. P. Pavlova"
             ]
           },
           {
@@ -1432,8 +1437,8 @@
             "mode": "bus",
             "headsigns": [
               "Nádraží Hostivař",
-              "Háje",
-              "I. P. Pavlova"
+              "I. P. Pavlova",
+              "Háje"
             ]
           }
         ]
@@ -1457,7 +1462,8 @@
             "name": "907",
             "mode": "bus",
             "headsigns": [
-              "Letiště / Airport ✈"
+              "Letiště / Airport ✈",
+              "Bořislavka"
             ]
           },
           {
@@ -1465,7 +1471,8 @@
             "mode": "bus",
             "headsigns": [
               "Klánovice",
-              "Michelangelova"
+              "Michelangelova",
+              "Skalka"
             ]
           },
           {
@@ -1673,7 +1680,8 @@
             "name": "20",
             "mode": "tram",
             "headsigns": [
-              "Sídliště Modřany"
+              "Sídliště Modřany",
+              "Vozovna Pankrác"
             ]
           },
           {
@@ -1705,7 +1713,8 @@
             "name": "26",
             "mode": "tram",
             "headsigns": [
-              "Nádraží Hostivař"
+              "Nádraží Hostivař",
+              "Krematorium Strašnice"
             ]
           },
           {
@@ -1746,6 +1755,13 @@
             ]
           },
           {
+            "name": "13",
+            "mode": "tram",
+            "headsigns": [
+              "Vozovna Vokovice"
+            ]
+          },
+          {
             "name": "18",
             "mode": "tram",
             "headsigns": [
@@ -1756,7 +1772,8 @@
             "name": "20",
             "mode": "tram",
             "headsigns": [
-              "Dědina"
+              "Dědina",
+              "Vozovna Vokovice"
             ]
           },
           {
@@ -1864,7 +1881,8 @@
             "mode": "bus",
             "headsigns": [
               "Sídliště Písnice",
-              "I. P. Pavlova"
+              "I. P. Pavlova",
+              "Nové Butovice"
             ]
           }
         ]
@@ -1887,7 +1905,8 @@
             "mode": "bus",
             "headsigns": [
               "Dejvická",
-              "Blatiny"
+              "Blatiny",
+              "Sídliště Řepy"
             ]
           },
           {
@@ -2158,7 +2177,8 @@
             "mode": "bus",
             "headsigns": [
               "Sídliště Písnice",
-              "I. P. Pavlova"
+              "I. P. Pavlova",
+              "Nové Butovice"
             ]
           }
         ]
@@ -2293,8 +2313,8 @@
             "mode": "bus",
             "headsigns": [
               "Koleje Jižní Město",
-              "Chodov",
-              "Na Jelenách"
+              "Na Jelenách",
+              "Chodov"
             ]
           },
           {
@@ -2368,7 +2388,7 @@
             "headsigns": [
               "Sídliště Čimice",
               "Budějovická",
-              "Kobylisy"
+              "I. P. Pavlova"
             ]
           },
           {
@@ -2377,7 +2397,7 @@
             "headsigns": [
               "Cukrovar Čakovice",
               "Sídliště Čakovice",
-              "I. P. Pavlova"
+              "Roztyly"
             ]
           }
         ]
@@ -2544,8 +2564,8 @@
             "mode": "bus",
             "headsigns": [
               "Nádraží Hostivař",
-              "Háje",
-              "I. P. Pavlova"
+              "I. P. Pavlova",
+              "Háje"
             ]
           },
           {
