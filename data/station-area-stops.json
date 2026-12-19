@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:34:43.174Z",
+  "generatedAt": "2026-12-19T08:14:29.093Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -17,14 +17,6 @@
             ]
           },
           {
-            "name": "2",
-            "mode": "tram",
-            "headsigns": [
-              "Náměstí Bratří Synků",
-              "Sídliště Petřiny"
-            ]
-          },
-          {
             "name": "3",
             "mode": "tram",
             "headsigns": [
@@ -33,19 +25,10 @@
             ]
           },
           {
-            "name": "4",
-            "mode": "tram",
-            "headsigns": [
-              "Čechovo náměstí",
-              "Radlická"
-            ]
-          },
-          {
             "name": "5",
             "mode": "tram",
             "headsigns": [
-              "Nádraží Holešovice",
-              "Slivenec"
+              "Nádraží Holešovice"
             ]
           },
           {
@@ -56,32 +39,10 @@
             ]
           },
           {
-            "name": "7",
-            "mode": "tram",
-            "headsigns": [
-              "Kotlářka"
-            ]
-          },
-          {
             "name": "8",
             "mode": "tram",
             "headsigns": [
               "Nádraží Podbaba"
-            ]
-          },
-          {
-            "name": "9",
-            "mode": "tram",
-            "headsigns": [
-              "Sídliště Řepy",
-              "Nákladové nádraží Žižkov"
-            ]
-          },
-          {
-            "name": "10",
-            "mode": "tram",
-            "headsigns": [
-              "Sídliště Řepy"
             ]
           },
           {
@@ -94,17 +55,9 @@
             ]
           },
           {
-            "name": "13",
-            "mode": "tram",
-            "headsigns": [
-              "Náměstí Bratří Synků"
-            ]
-          },
-          {
             "name": "15",
             "mode": "tram",
             "headsigns": [
-              "Olšanské hřbitovy",
               "Sídliště Barrandov"
             ]
           },
@@ -121,22 +74,6 @@
             "mode": "tram",
             "headsigns": [
               "Nádraží Podbaba"
-            ]
-          },
-          {
-            "name": "21",
-            "mode": "tram",
-            "headsigns": [
-              "Slivenec",
-              "Kubánské náměstí"
-            ]
-          },
-          {
-            "name": "22",
-            "mode": "tram",
-            "headsigns": [
-              "Zahradní Město",
-              "Nádraží Hostivař"
             ]
           },
           {
@@ -158,14 +95,6 @@
             "mode": "tram",
             "headsigns": [
               "Bílá Hora"
-            ]
-          },
-          {
-            "name": "26",
-            "mode": "tram",
-            "headsigns": [
-              "Nádraží Hostivař",
-              "Dědina"
             ]
           },
           {
@@ -207,32 +136,10 @@
             ]
           },
           {
-            "name": "4",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Žižkov"
-            ]
-          },
-          {
-            "name": "5",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Žižkov"
-            ]
-          },
-          {
             "name": "6",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Hloubětín",
-              "Vozovna Žižkov"
-            ]
-          },
-          {
-            "name": "7",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Žižkov"
+              "Vozovna Hloubětín"
             ]
           },
           {
@@ -244,35 +151,11 @@
             ]
           },
           {
-            "name": "9",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Hloubětín",
-              "Vozovna Žižkov"
-            ]
-          },
-          {
-            "name": "10",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Hloubětín",
-              "Vozovna Žižkov"
-            ]
-          },
-          {
             "name": "12",
             "mode": "tram",
             "headsigns": [
               "Lehovec",
               "Vozovna Hloubětín"
-            ]
-          },
-          {
-            "name": "15",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Hloubětín",
-              "Vozovna Žižkov"
             ]
           },
           {
@@ -286,23 +169,14 @@
             "name": "21",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Hloubětín",
-              "Vozovna Žižkov"
-            ]
-          },
-          {
-            "name": "22",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Žižkov"
+              "Vozovna Hloubětín"
             ]
           },
           {
             "name": "23",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Hloubětín",
-              "Vozovna Žižkov"
+              "Vozovna Hloubětín"
             ]
           },
           {
@@ -320,18 +194,10 @@
             ]
           },
           {
-            "name": "26",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Žižkov"
-            ]
-          },
-          {
             "name": "31",
             "mode": "tram",
             "headsigns": [
-              "Vysočanská",
-              "Spojovací"
+              "Vysočanská"
             ]
           },
           {
@@ -345,8 +211,7 @@
             "name": "91",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Kobylisy",
-              "Vozovna Žižkov"
+              "Vozovna Kobylisy"
             ]
           },
           {
@@ -368,27 +233,6 @@
             "mode": "tram",
             "headsigns": [
               "Lehovec"
-            ]
-          },
-          {
-            "name": "95",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Žižkov"
-            ]
-          },
-          {
-            "name": "97",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Žižkov"
-            ]
-          },
-          {
-            "name": "98",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Hloubětín"
             ]
           }
         ]
@@ -523,8 +367,8 @@
             "name": "405",
             "mode": "bus",
             "headsigns": [
-              "Vrchlabí,aut.st.",
-              "Špindlerův Mlýn,aut.st."
+              "Špindlerův Mlýn,aut.st.",
+              "Vrchlabí,aut.st."
             ]
           },
           {
@@ -863,8 +707,7 @@
             "name": "224",
             "mode": "bus",
             "headsigns": [
-              "Dolnopočernický hřbitov",
-              "Vinice Dolní Počernice"
+              "Dolnopočernický hřbitov"
             ]
           }
         ]
@@ -1048,26 +891,11 @@
         "lon": 14.425279,
         "routes": [
           {
-            "name": "2",
-            "mode": "tram",
-            "headsigns": [
-              "Náměstí Bratří Synků"
-            ]
-          },
-          {
             "name": "3",
             "mode": "tram",
             "headsigns": [
               "Nádraží Braník",
               "Sídliště Modřany"
-            ]
-          },
-          {
-            "name": "4",
-            "mode": "tram",
-            "headsigns": [
-              "Čechovo náměstí",
-              "Radlická"
             ]
           },
           {
@@ -1097,18 +925,10 @@
             ]
           },
           {
-            "name": "10",
-            "mode": "tram",
-            "headsigns": [
-              "Sídliště Řepy"
-            ]
-          },
-          {
             "name": "21",
             "mode": "tram",
             "headsigns": [
-              "Slivenec",
-              "Kubánské náměstí"
+              "Slivenec"
             ]
           },
           {
@@ -1186,13 +1006,6 @@
             ]
           },
           {
-            "name": "4",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Žižkov"
-            ]
-          },
-          {
             "name": "5",
             "mode": "tram",
             "headsigns": [
@@ -1206,8 +1019,7 @@
             "mode": "tram",
             "headsigns": [
               "Nádraží Holešovice",
-              "Vozovna Kobylisy",
-              "Vozovna Hloubětín"
+              "Vozovna Kobylisy"
             ]
           },
           {
@@ -1215,16 +1027,8 @@
             "mode": "tram",
             "headsigns": [
               "Spojovací",
-              "Nákladové nádraží Žižkov",
-              "Vozovna Žižkov"
-            ]
-          },
-          {
-            "name": "10",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Hloubětín",
-              "Vozovna Žižkov"
+              "Vozovna Žižkov",
+              "Vozovna Hloubětín"
             ]
           },
           {
@@ -1262,8 +1066,7 @@
             "name": "31",
             "mode": "tram",
             "headsigns": [
-              "Vysočanská",
-              "Spojovací"
+              "Vysočanská"
             ]
           },
           {
@@ -1291,9 +1094,7 @@
             "name": "95",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Kobylisy",
-              "Olšanské hřbitovy",
-              "Vozovna Žižkov"
+              "Vozovna Kobylisy"
             ]
           },
           {
@@ -1308,7 +1109,6 @@
             "mode": "tram",
             "headsigns": [
               "Spojovací",
-              "Olšanské hřbitovy",
               "Vozovna Hloubětín"
             ]
           }
@@ -1365,8 +1165,8 @@
             "mode": "tram",
             "headsigns": [
               "Spojovací",
-              "Ústřední dílny DP",
-              "Vozovna Hloubětín"
+              "Vozovna Hloubětín",
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -1396,8 +1196,7 @@
             "name": "96",
             "mode": "tram",
             "headsigns": [
-              "Vozovna Žižkov",
-              "Krematorium Strašnice"
+              "Vozovna Žižkov"
             ]
           }
         ]
@@ -1688,8 +1487,8 @@
             "name": "21",
             "mode": "tram",
             "headsigns": [
-              "Kubánské náměstí",
-              "Slivenec"
+              "Slivenec",
+              "Kubánské náměstí"
             ]
           },
           {
@@ -2533,7 +2332,8 @@
             "name": "110",
             "mode": "bus",
             "headsigns": [
-              "Hloubětín"
+              "Hloubětín",
+              "Depo Hostivař"
             ]
           },
           {
@@ -2686,7 +2486,8 @@
             "name": "110",
             "mode": "bus",
             "headsigns": [
-              "Hloubětín"
+              "Hloubětín",
+              "Depo Hostivař"
             ]
           },
           {
