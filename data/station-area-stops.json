@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:30:58.487Z",
+  "generatedAt": "2026-12-21T09:19:24.264Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -74,13 +74,6 @@
             "mode": "tram",
             "headsigns": [
               "Nádraží Podbaba"
-            ]
-          },
-          {
-            "name": "23",
-            "mode": "tram",
-            "headsigns": [
-              "Královka"
             ]
           },
           {
@@ -167,13 +160,6 @@
           },
           {
             "name": "21",
-            "mode": "tram",
-            "headsigns": [
-              "Vozovna Hloubětín"
-            ]
-          },
-          {
-            "name": "23",
             "mode": "tram",
             "headsigns": [
               "Vozovna Hloubětín"
@@ -925,13 +911,6 @@
             ]
           },
           {
-            "name": "21",
-            "mode": "tram",
-            "headsigns": [
-              "Slivenec"
-            ]
-          },
-          {
             "name": "23",
             "mode": "tram",
             "headsigns": [
@@ -1032,13 +1011,6 @@
             ]
           },
           {
-            "name": "12",
-            "mode": "tram",
-            "headsigns": [
-              "Lehovec"
-            ]
-          },
-          {
             "name": "21",
             "mode": "tram",
             "headsigns": [
@@ -1051,8 +1023,7 @@
             "mode": "tram",
             "headsigns": [
               "Bílá labuť",
-              "Vozovna Žižkov",
-              "Vozovna Hloubětín"
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -1456,8 +1427,7 @@
             "name": "8",
             "mode": "tram",
             "headsigns": [
-              "Nádraží Podbaba",
-              "Starý Hloubětín"
+              "Nádraží Podbaba"
             ]
           },
           {
