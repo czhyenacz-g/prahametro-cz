@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:19:24.264Z",
+  "generatedAt": "2026-12-22T09:18:03.253Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -603,14 +603,17 @@
             "mode": "bus",
             "headsigns": [
               "Praha,Černý Most",
-              "Brandýs n.L.-St.Bol.,nem."
+              "Brandýs n.L.-St.Bol.,aut.st.",
+              "Benátky n.Jiz.,Husovo nám."
             ]
           },
           {
             "name": "367",
             "mode": "bus",
             "headsigns": [
-              "Brandýs n.L.-St.Bol.,aut.st."
+              "Brandýs n.L.-St.Bol.,aut.st.",
+              "Praha,Černý Most",
+              "Brandýs n.L.-St.Bol.,nem."
             ]
           },
           {
@@ -774,8 +777,8 @@
             "mode": "bus",
             "headsigns": [
               "Svémyslice",
-              "Praha,Čertousy",
-              "Brandýs n.L.-St.Bol.,nádr."
+              "Brandýs n.L.-St.Bol.,aut.st.",
+              "Praha,Čertousy"
             ]
           }
         ]
@@ -2371,7 +2374,8 @@
             "name": "321",
             "mode": "bus",
             "headsigns": [
-              "Brandýs n.L.-St.Bol.,nádr."
+              "Brandýs n.L.-St.Bol.,nádr.",
+              "Čelákovice,žel.st."
             ]
           },
           {
@@ -2515,7 +2519,9 @@
             "name": "378",
             "mode": "bus",
             "headsigns": [
-              "Radonice,Spojovací"
+              "Radonice,Spojovací",
+              "Svémyslice",
+              "Jenštejn,Hradní"
             ]
           }
         ]
@@ -2530,8 +2536,8 @@
             "name": "182",
             "mode": "bus",
             "headsigns": [
-              "Vysočanská",
-              "Opatov"
+              "Opatov",
+              "Vysočanská"
             ]
           },
           {
@@ -2605,7 +2611,9 @@
             "name": "378",
             "mode": "bus",
             "headsigns": [
-              "Radonice,Spojovací"
+              "Radonice,Spojovací",
+              "Svémyslice",
+              "Jenštejn,Hradní"
             ]
           }
         ]
@@ -2620,7 +2628,8 @@
             "name": "321",
             "mode": "bus",
             "headsigns": [
-              "Brandýs n.L.-St.Bol.,nádr."
+              "Brandýs n.L.-St.Bol.,nádr.",
+              "Čelákovice,žel.st."
             ]
           },
           {
