@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:18:03.253Z",
+  "generatedAt": "2026-12-23T08:57:06.889Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -218,7 +218,8 @@
             "name": "94",
             "mode": "tram",
             "headsigns": [
-              "Lehovec"
+              "Lehovec",
+              "Harfa"
             ]
           }
         ]
@@ -565,7 +566,8 @@
             "name": "912",
             "mode": "bus",
             "headsigns": [
-              "Lehovec"
+              "Lehovec",
+              "Nádraží Libeň"
             ]
           }
         ]
@@ -1061,7 +1063,8 @@
             "name": "94",
             "mode": "tram",
             "headsigns": [
-              "Lehovec"
+              "Lehovec",
+              "Harfa"
             ]
           },
           {
@@ -2305,8 +2308,8 @@
             "name": "110",
             "mode": "bus",
             "headsigns": [
-              "Hloubětín",
-              "Depo Hostivař"
+              "Depo Hostivař",
+              "Hloubětín"
             ]
           },
           {
@@ -2374,8 +2377,8 @@
             "name": "321",
             "mode": "bus",
             "headsigns": [
-              "Brandýs n.L.-St.Bol.,nádr.",
-              "Čelákovice,žel.st."
+              "Čelákovice,žel.st.",
+              "Brandýs n.L.-St.Bol.,nádr."
             ]
           },
           {
@@ -2460,8 +2463,8 @@
             "name": "110",
             "mode": "bus",
             "headsigns": [
-              "Hloubětín",
-              "Depo Hostivař"
+              "Depo Hostivař",
+              "Hloubětín"
             ]
           },
           {
@@ -2536,8 +2539,8 @@
             "name": "182",
             "mode": "bus",
             "headsigns": [
-              "Opatov",
-              "Vysočanská"
+              "Vysočanská",
+              "Opatov"
             ]
           },
           {
@@ -2628,8 +2631,8 @@
             "name": "321",
             "mode": "bus",
             "headsigns": [
-              "Brandýs n.L.-St.Bol.,nádr.",
-              "Čelákovice,žel.st."
+              "Čelákovice,žel.st.",
+              "Brandýs n.L.-St.Bol.,nádr."
             ]
           },
           {
