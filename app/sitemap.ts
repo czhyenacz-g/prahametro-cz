@@ -51,5 +51,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // /90206 — jen česky, bez hreflang.
     { url: `${SITE_URL}${SMS_90206_PATH}`, changeFrequency: "monthly", priority: 0.7 },
     ...STATION_URLS.map((url) => ({ url, changeFrequency: "weekly" as const, priority: 0.6 })),
+    // Napojení AI asistenta (MCP), jen česky.
+    { url: `${SITE_URL}/mcp`, changeFrequency: "monthly", priority: 0.4 },
   ];
 }

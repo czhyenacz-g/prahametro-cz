@@ -8,6 +8,9 @@ import { NIGHT_LOCALE_TO_ROUTE } from "../lib/i18n/night-routes.ts";
 /** Sdílený odkaz české patičky na přehled čísla 90206 (stránka je jen česky). */
 export const FOOTER_SMS_90206_LINK = { href: "/90206", label: "90206 – SMS jízdenky a parkovné" } as const;
 
+/** Odkaz na stránku /mcp (napojení AI asistenta). Stránka je česky, popisek podle jazyka webu. */
+const MCP_LABEL = { cs: "Pro AI (MCP)", en: "For AI (MCP)", de: "Für KI (MCP)", uk: "Для ШІ (MCP)" } as const;
+
 export type AppFooterProps = {
   /**
    * Nenápadný odkaz nad disclaimerem (zadání bod 3) — výchozí (homepage,
@@ -55,6 +58,11 @@ export default function AppFooter({ bottomLink }: AppFooterProps) {
             {FOOTER_SMS_90206_LINK.label}
           </a>
         )}
+      </p>
+      <p className="mt-2">
+        <a href="/mcp" className="text-gray-500 underline hover:text-gray-900">
+          {MCP_LABEL[locale]}
+        </a>
       </p>
       <p className="mt-2 text-[11px] text-gray-400">{dict.footer.disclaimer}</p>
     </footer>

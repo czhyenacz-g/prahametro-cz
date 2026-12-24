@@ -42,3 +42,12 @@ Podrobnosti API: `docs/claude-reports.md` v repozitáři
 ## Strategická vize
 
 Dlouhodobý směr projektu je v [`VISION.md`](VISION.md). Před větší změnou si ho přečti a v plánu i ve Final Reportu krátce zhodnoť pět kritérií rozvoje. Centrální přehled je `/srv/projects/THINKING_BIG_2031.md`.
+
+
+## MCP server pro AI asistenty
+
+Web má veřejný MCP server jen pro čtení: `/api/mcp`, dokumentace `/mcp`, dále `/llms.txt` a `/mcp.json`.
+
+- `lib/mcp/config.ts` je jediný zdroj textů a metadat, `lib/mcp/tools.ts` nástroje projektu. `lib/mcp/core.ts` je společný všem projektům (vzor je v repozitáři `starter`), projektové věci do něj nepiš.
+- Při nové veřejné funkci zvaž, jestli má smysl zpřístupnit ji nástrojem. Použij existující logiku a data, kvůli MCP nestav nic složitého a nezveřejňuj neveřejná data.
+- Po změně uprav texty, zvyš `version`, spusť `node scripts/mcp-server-json.ts` a testy. `registryName` neměň.
