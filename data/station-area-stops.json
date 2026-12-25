@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:03:47.938Z",
+  "generatedAt": "2026-12-25T09:17:17.639Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -1011,8 +1011,7 @@
             "mode": "tram",
             "headsigns": [
               "Spojovací",
-              "Vozovna Žižkov",
-              "Vozovna Hloubětín"
+              "Vozovna Žižkov"
             ]
           },
           {
@@ -1447,8 +1446,7 @@
             "name": "18",
             "mode": "tram",
             "headsigns": [
-              "Nádraží Podbaba",
-              "Vozovna Pankrác"
+              "Nádraží Podbaba"
             ]
           },
           {
@@ -2447,8 +2445,8 @@
             "name": "911",
             "mode": "bus",
             "headsigns": [
-              "Cukrovar Čakovice",
-              "Sídliště Čakovice"
+              "Sídliště Čakovice",
+              "Cukrovar Čakovice"
             ]
           }
         ]
