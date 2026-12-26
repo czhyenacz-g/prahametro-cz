@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:17:17.639Z",
+  "generatedAt": "2026-12-26T08:52:56.058Z",
   "source": "https://data.pid.cz/PID_GTFS.zip",
   "stations": {
     "U689S1": [
@@ -354,8 +354,8 @@
             "name": "405",
             "mode": "bus",
             "headsigns": [
-              "Špindlerův Mlýn,aut.st.",
-              "Vrchlabí,aut.st."
+              "Vrchlabí,aut.st.",
+              "Špindlerův Mlýn,aut.st."
             ]
           },
           {
@@ -1212,8 +1212,7 @@
             "mode": "bus",
             "headsigns": [
               "Nádraží Hostivař",
-              "I. P. Pavlova",
-              "Háje"
+              "I. P. Pavlova"
             ]
           }
         ]
@@ -1229,8 +1228,7 @@
             "mode": "bus",
             "headsigns": [
               "Sídliště Čimice",
-              "Kobylisy",
-              "Masarykovo nádraží"
+              "Kobylisy"
             ]
           },
           {
@@ -2338,8 +2336,7 @@
             "mode": "bus",
             "headsigns": [
               "Nádraží Hostivař",
-              "I. P. Pavlova",
-              "Háje"
+              "I. P. Pavlova"
             ]
           },
           {
